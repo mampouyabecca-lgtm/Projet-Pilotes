@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ajouter un Patient</title>
+</head>
+<body>
+    <h1>Ajouter un Patient</h1>
+    <form method="POST" enctype="multipart/form-data">
+        <label>Nom :</label>
+        <input type="text" name="nom" required><br><br>
+        
+        <label>Prénom :</label>
+        <input type="text" name="prenom" required><br><br>
+        
+        <label>Date de naissance :</label>
+        <input type="date" name="date_naissance" required><br><br>
+        
+        <label>Sexe :</label>
+        <select name="sexe">
+            <option value="M">Masculin</option>
+            <option value="F">Féminin</option>
+        </select><br><br>
+        
+        <label>Groupe sanguin :</label>
+        <input type="text" name="groupe_sanguin"><br><br>
+
+        <label>Photo :</label>
+        <input type="file" name="photo" accept="image/*"><br><br>
+        
+        <button type="submit">Ajouter</button>
+
+    </form>
+    <a href="/patients">Retour à la liste</a>
+</body>
+</html>

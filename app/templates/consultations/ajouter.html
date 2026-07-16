@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head><title>Ajouter une Consultation</title></head>
+<body>
+    <h1>Ajouter une Consultation</h1>
+    <form method="POST">
+        <label>Patient :</label>
+        <select name="patient_id" required>
+            {% for patient in patients %}
+                <option value="{{ patient.id }}">{{ patient.nom }} {{ patient.prenom }}</option>
+            {% endfor %}
+        </select><br><br>
+
+        <label>Médecin :</label>
+        <select name="medecin_id" required>
+            {% for medecin in medecins %}
+                <option value="{{ medecin.id }}">Dr. {{ medecin.nom }} {{ medecin.prenom }}</option>
+            {% endfor %}
+        </select><br><br>
+
+        <label>Date et heure :</label>
+        <input type="datetime-local" name="date_heure" required><br><br>
+
+        <label>Durée :</label>
+        <select name="duree">
+            <option value="15">15 minutes</option>
+            <option value="30">30 minutes</option>
+            <option value="60">60 minutes</option>
+        </select><br><br>
+
+        <label>Motif :</label>
+        <input type="text" name="motif" required><br><br>
+
+        <button type="submit">Ajouter</button>
+    </form>
+    <a href="/consultations">Retour à la liste</a>
+</body>
+</html>

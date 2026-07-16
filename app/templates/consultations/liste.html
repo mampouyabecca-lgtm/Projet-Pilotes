@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><title>Consultations</title></head>
+<body>
+    <h1>Liste des Consultations</h1>
+    <a href="/consultations/ajouter">+ Ajouter une consultation</a>
+    <br><br>
+    {% if consultations %}
+        <ul>
+        {% for c in consultations %}
+            <li>{{ c.date_heure }} - Patient #{{ c.patient_id }} - Dr #{{ c.medecin_id }} - {{ c.motif }}</li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>Aucune consultation pour l'instant.</p>
+    {% endif %}
+    <br>
+    <a href="/patients">← Retour patients</a>
+</body>
+</html>

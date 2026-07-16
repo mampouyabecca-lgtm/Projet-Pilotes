@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head><title>Ajouter un Médecin</title></head>
+<body>
+    <h1>Ajouter un Médecin</h1>
+    <form method="POST">
+        <label>Nom :</label>
+        <input type="text" name="nom" required><br><br>
+        
+        <label>Prénom :</label>
+        <input type="text" name="prenom" required><br><br>
+        
+        <label>Spécialité :</label>
+        <select name="specialite">
+            <option value="Pédiatrie générale">Pédiatrie générale</option>
+            <option value="Néonatalogie">Néonatalogie</option>
+            <option value="Cardiologie pédiatrique">Cardiologie pédiatrique</option>
+        </select><br><br>
+        
+        <label>Numéro d'ordre :</label>
+        <input type="text" name="numero_ordre"><br><br>
+        
+        <button type="submit">Ajouter</button>
+    </form>
+    <a href="/medecins">Retour à la liste</a>
+</body>
+</html>

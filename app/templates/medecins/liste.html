@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><title>Liste des Médecins</title></head>
+<body>
+    <h1>Liste des Médecins</h1>
+    <a href="/medecins/ajouter">+ Ajouter un médecin</a>
+    <br><br>
+    {% if medecins %}
+        <ul>
+        {% for medecin in medecins %}
+            <li>Dr. {{ medecin.nom }} {{ medecin.prenom }} - {{ medecin.specialite }}</li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>Aucun médecin pour l'instant.</p>
+    {% endif %}
+    <br>
+    <a href="/patients">← Retour patients</a>
+</body>
+</html>
